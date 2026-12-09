@@ -1,6 +1,7 @@
 # 👩‍💻 Belén Palavecino | Mi Portafolio!
-[Uploading Portafolio de Belén Palavecino-____.png…]()
 
+
+<img width="1672" height="941" alt="Portafolio de Belén Palavecino-____" src="https://github.com/user-attachments/assets/bc3c1600-f570-428c-bacc-a51cb910e1d5" />
 
 ¡Hola! Bienvenido/a a mi portafolio personal.
 
